@@ -1,0 +1,18 @@
+@prefix r: <urn:recoveriq:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix s: <http://www.w3.org/2000/01/rdf-schema#> .
+r:Failure a owl:Class .
+r:Action a owl:Class .
+r:suggests a owl:ObjectProperty ; s:domain r:Failure ; s:range r:Action .
+r:STOP a r:Action .
+r:WAIT a r:Action .
+r:RETRY_PAYMENT a r:Action .
+r:SEND_PAYMENT_LINK a r:Action .
+r:ESCALATE_HUMAN a r:Action .
+r:INSUFFICIENT_FUNDS a r:Failure ; r:suggests r:WAIT .
+r:NETWORK_FAILURE a r:Failure ; r:suggests r:RETRY_PAYMENT .
+r:CARD_EXPIRED a r:Failure ; r:suggests r:SEND_PAYMENT_LINK .
+r:MANDATE_CANCELLED a r:Failure ; r:suggests r:STOP .
+r:UNKNOWN a r:Failure ; r:suggests r:ESCALATE_HUMAN .
+r:BANK_DECLINED a r:Failure ; r:suggests r:ESCALATE_HUMAN .
+r:AUTHENTICATION_FAILURE a r:Failure ; r:suggests r:ESCALATE_HUMAN .

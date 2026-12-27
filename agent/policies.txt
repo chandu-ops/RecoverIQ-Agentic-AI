@@ -1,0 +1,13 @@
+NETWORK_FAILURE | RETRY_PAYMENT | Check the provider for settlement before considering a retry.
+
+INSUFFICIENT_FUNDS | WAIT | Wait for funds and check retry limits before reconsidering.
+
+CARD_EXPIRED | SEND_PAYMENT_LINK | Offer a secure update link after consent and contact checks.
+
+BANK_DECLINED | ESCALATE_HUMAN | Ask a reviewer to investigate the issuer decline.
+
+AUTHENTICATION_FAILURE | ESCALATE_HUMAN | Request a review of the authentication failure.
+
+MANDATE_CANCELLED | STOP | Do not attempt a debit under a cancelled mandate.
+
+UNKNOWN | ESCALATE_HUMAN | Investigate the unclassified failure.

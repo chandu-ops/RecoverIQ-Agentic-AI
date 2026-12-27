@@ -1,0 +1,9 @@
+{
+"NETWORK_FAILURE":["Connection timed out","Payment gateway lost connectivity","Network outage during transfer"],
+"CARD_EXPIRED":["The card is past its expiry date","My debit card expired","Card validity ended yesterday"],
+"INSUFFICIENT_FUNDS":["The balance is too low","Unable to pay due to insufficient funds","Not enough money in my account"],
+"MANDATE_CANCELLED":["The customer revoked the debit mandate","The mandate was cancelled","Recurring payment authorization withdrawn"],
+"BANK_DECLINED":["The issuing bank refused payment","Bank declined this charge","Issuer rejected the transaction"],
+"AUTHENTICATION_FAILURE":["Authentication failed","Could not verify identity","Cardholder verification unsuccessful"],
+"UNKNOWN":["Unclassified problem","Unknown payment error","No reason was given"]
+}

@@ -1,0 +1,224 @@
+{
+  "all-MiniLM-L6-v2": {
+    "correct": 17,
+    "total": 21,
+    "rows": [
+      {
+        "query": "Connection timed out",
+        "expected": "NETWORK_FAILURE",
+        "predicted": "NETWORK_FAILURE"
+      },
+      {
+        "query": "Payment gateway lost connectivity",
+        "expected": "NETWORK_FAILURE",
+        "predicted": "NETWORK_FAILURE"
+      },
+      {
+        "query": "Network outage during transfer",
+        "expected": "NETWORK_FAILURE",
+        "predicted": "NETWORK_FAILURE"
+      },
+      {
+        "query": "The card is past its expiry date",
+        "expected": "CARD_EXPIRED",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "My debit card expired",
+        "expected": "CARD_EXPIRED",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "Card validity ended yesterday",
+        "expected": "CARD_EXPIRED",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "The balance is too low",
+        "expected": "INSUFFICIENT_FUNDS",
+        "predicted": "INSUFFICIENT_FUNDS"
+      },
+      {
+        "query": "Unable to pay due to insufficient funds",
+        "expected": "INSUFFICIENT_FUNDS",
+        "predicted": "INSUFFICIENT_FUNDS"
+      },
+      {
+        "query": "Not enough money in my account",
+        "expected": "INSUFFICIENT_FUNDS",
+        "predicted": "INSUFFICIENT_FUNDS"
+      },
+      {
+        "query": "The customer revoked the debit mandate",
+        "expected": "MANDATE_CANCELLED",
+        "predicted": "MANDATE_CANCELLED"
+      },
+      {
+        "query": "The mandate was cancelled",
+        "expected": "MANDATE_CANCELLED",
+        "predicted": "MANDATE_CANCELLED"
+      },
+      {
+        "query": "Recurring payment authorization withdrawn",
+        "expected": "MANDATE_CANCELLED",
+        "predicted": "INSUFFICIENT_FUNDS"
+      },
+      {
+        "query": "The issuing bank refused payment",
+        "expected": "BANK_DECLINED",
+        "predicted": "MANDATE_CANCELLED"
+      },
+      {
+        "query": "Bank declined this charge",
+        "expected": "BANK_DECLINED",
+        "predicted": "BANK_DECLINED"
+      },
+      {
+        "query": "Issuer rejected the transaction",
+        "expected": "BANK_DECLINED",
+        "predicted": "AUTHENTICATION_FAILURE"
+      },
+      {
+        "query": "Authentication failed",
+        "expected": "AUTHENTICATION_FAILURE",
+        "predicted": "AUTHENTICATION_FAILURE"
+      },
+      {
+        "query": "Could not verify identity",
+        "expected": "AUTHENTICATION_FAILURE",
+        "predicted": "AUTHENTICATION_FAILURE"
+      },
+      {
+        "query": "Cardholder verification unsuccessful",
+        "expected": "AUTHENTICATION_FAILURE",
+        "predicted": "AUTHENTICATION_FAILURE"
+      },
+      {
+        "query": "Unclassified problem",
+        "expected": "UNKNOWN",
+        "predicted": "UNKNOWN"
+      },
+      {
+        "query": "Unknown payment error",
+        "expected": "UNKNOWN",
+        "predicted": "AUTHENTICATION_FAILURE"
+      },
+      {
+        "query": "No reason was given",
+        "expected": "UNKNOWN",
+        "predicted": "UNKNOWN"
+      }
+    ]
+  },
+  "paraphrase-MiniLM-L3-v2": {
+    "correct": 15,
+    "total": 21,
+    "rows": [
+      {
+        "query": "Connection timed out",
+        "expected": "NETWORK_FAILURE",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "Payment gateway lost connectivity",
+        "expected": "NETWORK_FAILURE",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "Network outage during transfer",
+        "expected": "NETWORK_FAILURE",
+        "predicted": "NETWORK_FAILURE"
+      },
+      {
+        "query": "The card is past its expiry date",
+        "expected": "CARD_EXPIRED",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "My debit card expired",
+        "expected": "CARD_EXPIRED",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "Card validity ended yesterday",
+        "expected": "CARD_EXPIRED",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "The balance is too low",
+        "expected": "INSUFFICIENT_FUNDS",
+        "predicted": "UNKNOWN"
+      },
+      {
+        "query": "Unable to pay due to insufficient funds",
+        "expected": "INSUFFICIENT_FUNDS",
+        "predicted": "INSUFFICIENT_FUNDS"
+      },
+      {
+        "query": "Not enough money in my account",
+        "expected": "INSUFFICIENT_FUNDS",
+        "predicted": "INSUFFICIENT_FUNDS"
+      },
+      {
+        "query": "The customer revoked the debit mandate",
+        "expected": "MANDATE_CANCELLED",
+        "predicted": "MANDATE_CANCELLED"
+      },
+      {
+        "query": "The mandate was cancelled",
+        "expected": "MANDATE_CANCELLED",
+        "predicted": "MANDATE_CANCELLED"
+      },
+      {
+        "query": "Recurring payment authorization withdrawn",
+        "expected": "MANDATE_CANCELLED",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "The issuing bank refused payment",
+        "expected": "BANK_DECLINED",
+        "predicted": "BANK_DECLINED"
+      },
+      {
+        "query": "Bank declined this charge",
+        "expected": "BANK_DECLINED",
+        "predicted": "BANK_DECLINED"
+      },
+      {
+        "query": "Issuer rejected the transaction",
+        "expected": "BANK_DECLINED",
+        "predicted": "BANK_DECLINED"
+      },
+      {
+        "query": "Authentication failed",
+        "expected": "AUTHENTICATION_FAILURE",
+        "predicted": "AUTHENTICATION_FAILURE"
+      },
+      {
+        "query": "Could not verify identity",
+        "expected": "AUTHENTICATION_FAILURE",
+        "predicted": "AUTHENTICATION_FAILURE"
+      },
+      {
+        "query": "Cardholder verification unsuccessful",
+        "expected": "AUTHENTICATION_FAILURE",
+        "predicted": "CARD_EXPIRED"
+      },
+      {
+        "query": "Unclassified problem",
+        "expected": "UNKNOWN",
+        "predicted": "UNKNOWN"
+      },
+      {
+        "query": "Unknown payment error",
+        "expected": "UNKNOWN",
+        "predicted": "AUTHENTICATION_FAILURE"
+      },
+      {
+        "query": "No reason was given",
+        "expected": "UNKNOWN",
+        "predicted": "UNKNOWN"
+      }
+    ]
+  }
+}

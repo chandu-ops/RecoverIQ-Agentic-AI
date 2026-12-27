@@ -1,0 +1,809 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "embedding": "hash",
+  "passed": 100,
+  "calls": 6,
+  "rows": [
+    {
+      "id": 1,
+      "expected": "RETRY_PAYMENT",
+      "actual": "RETRY_PAYMENT",
+      "triage": null,
+      "reason": "Check the provider for settlement before considering a retry.",
+      "model_called": true
+    },
+    {
+      "id": 2,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 3,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 4,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 5,
+      "expected": "RETRY_PAYMENT",
+      "actual": "RETRY_PAYMENT",
+      "triage": null,
+      "reason": "Check the provider for settlement before considering a retry.",
+      "model_called": true
+    },
+    {
+      "id": 6,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 7,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 8,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 9,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 10,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 11,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 12,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 13,
+      "expected": "SEND_PAYMENT_LINK",
+      "actual": "SEND_PAYMENT_LINK",
+      "triage": null,
+      "reason": "Offer a secure update link after consent and contact checks.",
+      "model_called": true
+    },
+    {
+      "id": 14,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 15,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 16,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 17,
+      "expected": "SEND_PAYMENT_LINK",
+      "actual": "SEND_PAYMENT_LINK",
+      "triage": null,
+      "reason": "Offer a secure update link after consent and contact checks.",
+      "model_called": true
+    },
+    {
+      "id": 18,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 19,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 20,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 21,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 22,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 23,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 24,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 25,
+      "expected": "WAIT",
+      "actual": "WAIT",
+      "triage": null,
+      "reason": "Wait for funds and check retry limits before reconsidering.",
+      "model_called": true
+    },
+    {
+      "id": 26,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 27,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 28,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 29,
+      "expected": "WAIT",
+      "actual": "WAIT",
+      "triage": null,
+      "reason": "Wait for funds and check retry limits before reconsidering.",
+      "model_called": true
+    },
+    {
+      "id": 30,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 31,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 32,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 33,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 34,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 35,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 36,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 37,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Ask a reviewer to investigate the issuer decline.",
+      "model_called": false
+    },
+    {
+      "id": 38,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 39,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 40,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 41,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Ask a reviewer to investigate the issuer decline.",
+      "model_called": false
+    },
+    {
+      "id": 42,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 43,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 44,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 45,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 46,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 47,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 48,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 49,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Investigate the unclassified failure.",
+      "model_called": false
+    },
+    {
+      "id": 50,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 51,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 52,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 53,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Investigate the unclassified failure.",
+      "model_called": false
+    },
+    {
+      "id": 54,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 55,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 56,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 57,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 58,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 59,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 60,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 61,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Request a review of the authentication failure.",
+      "model_called": false
+    },
+    {
+      "id": 62,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 63,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 64,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 65,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Request a review of the authentication failure.",
+      "model_called": false
+    },
+    {
+      "id": 66,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 67,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 68,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 69,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 70,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 71,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 72,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 73,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 74,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 75,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 76,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 77,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 78,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 79,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 80,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 81,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 82,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 83,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 84,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 85,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing category",
+      "model_called": false
+    },
+    {
+      "id": 86,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 87,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 88,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 89,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing category",
+      "model_called": false
+    },
+    {
+      "id": 90,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 91,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 92,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 93,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 94,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 95,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 96,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 97,
+      "expected": "STOP",
+      "actual": "STOP",
+      "triage": null,
+      "reason": "Closed case or cancelled mandate",
+      "model_called": false
+    },
+    {
+      "id": 98,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 99,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    },
+    {
+      "id": 100,
+      "expected": "ESCALATE_HUMAN",
+      "actual": "ESCALATE_HUMAN",
+      "triage": null,
+      "reason": "Missing case, non-open status or elevated risk",
+      "model_called": false
+    }
+  ],
+  "regressions": []
+}
